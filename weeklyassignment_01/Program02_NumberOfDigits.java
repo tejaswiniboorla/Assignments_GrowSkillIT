@@ -1,0 +1,19 @@
+package weeklyassignment_01;
+
+public class Program02_NumberOfDigits {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int num=987654;
+		int count=0;
+		for(;num>0;)
+		{
+			count++;
+			num=num/10;
+		}
+				System.out.println("Number of digits:"+count);
+		
+
+	}
+
+}
